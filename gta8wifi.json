@@ -1,5 +1,19 @@
 [
   {
+    "datetime": 1797694231,
+    "files": [
+      {
+        "filename": "lineage-24.0-20261219-UNOFFICIAL-gta8wifi.zip",
+        "sha256": "21cf0743da7c7649ab3fa964bf12b9dc2f98b912ce5b4a6b91d9a587c56ed184",
+        "size": 1539244602,
+        "os_sdk_level": 37,
+        "url": "https://github.com/ismail-demirbas/android_device_samsung_gta8wifi/releases/download/ota-linegeos24-20261219/lineage-24.0-20261219-UNOFFICIAL-gta8wifi.zip"
+      }
+    ],
+    "type": "UNOFFICIAL",
+    "version": "24.0"
+  },
+  {
     "datetime": 1796590410,
     "files": [
       {
